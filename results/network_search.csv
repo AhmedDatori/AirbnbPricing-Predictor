@@ -1,0 +1,4 @@
+model,MAE (TRY),median % error,within 25% (%),R2 (log price),hidden layers,weights,epochs
+Neural network,1381,19.6,59.1,0.679,128 → 64,19201,48
+Neural network,1385,20.1,58.8,0.682,256 → 128 → 64,62977,32
+Neural network,1407,20.2,59.8,0.679,32 → 16,3265,157

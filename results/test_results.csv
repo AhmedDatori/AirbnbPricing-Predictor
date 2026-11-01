@@ -1,0 +1,9 @@
+model,MAE (TRY),median % error,within 25% (%),R2 (log price)
+Global median,2347,36.9,34.0,-0.001
+Median per district,2266,35.0,36.4,0.06
+Median per district + room type,2152,30.7,41.3,0.142
+Linear regression,1624,22.1,55.3,0.568
+Text only (TF-IDF + ridge),1820,26.8,47.4,0.412
+LightGBM,1358,19.1,60.4,0.684
+Neural network,1435,20.6,58.2,0.644
+LightGBM + text,1339,18.8,62.8,0.693

@@ -1,0 +1,5 @@
+# downloaded by the notebook; Inside Airbnb asks people not to republish the data
+data/
+.ipynb_checkpoints/
+__pycache__/
+.venv/

@@ -1,0 +1,7 @@
+model,MAE (TRY),median % error,within 25% (%),R2 (log price),num_leaves,min_child_samples,trees
+LightGBM,1345,18.8,61.3,0.705,63,10,266
+LightGBM,1353,18.5,61.2,0.705,31,10,297
+LightGBM,1354,18.4,61.7,0.704,15,10,584
+LightGBM,1355,18.5,60.9,0.705,31,40,238
+LightGBM,1356,18.6,61.1,0.705,63,40,255
+LightGBM,1364,18.9,61.5,0.706,15,40,570

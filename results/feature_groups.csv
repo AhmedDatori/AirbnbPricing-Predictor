@@ -1,0 +1,8 @@
+model,MAE (TRY),median % error,within 25% (%),R2 (log price),change in median % error
+all features,1345,18.8,61.3,0.705,0.0
+without location,1399,20.2,59.0,0.687,1.4
+without size and type,1826,25.6,49.3,0.484,6.8
+without reviews,1398,18.7,60.6,0.671,-0.1
+without host,1354,19.5,61.3,0.706,0.7
+without amenities,1471,22.2,55.2,0.662,3.4
+without booking rules,1391,18.9,61.3,0.687,0.1
